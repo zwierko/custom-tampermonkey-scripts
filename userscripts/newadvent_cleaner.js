@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         New Advent Cleaner
 // @namespace    http://tampermonkey.net/
-// @version      2026-11-30
+// @version      2026-12-21
 // @description  Clean up authors I don't want to see.
 // @author       ajz
 // @require      https://code.jquery.com/jquery-3.7.1.slim.min.js
@@ -21,5 +21,7 @@
     $('span.newsbyline:contains("Chris Stefanick")').parent().remove();
     $('span.newsbyline:contains("Robert Royal")').parent().remove();
     $('span.newsbyline:contains("Terry Mattingly")').parent().remove();
+
+    $('a[href*="pillarcatholic.com"]').parent().remove();
   });
 })();
